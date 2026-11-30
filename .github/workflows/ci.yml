@@ -29,9 +29,6 @@ jobs:
         run: uv sync --locked
 
       - name: prek hooks
-        env:
-          # beads-export needs bd and the beads server; it is a local-only hook.
-          SKIP: beads-export
         run: uv run prek run --all-files --show-diff-on-failure
 
       - name: Tests

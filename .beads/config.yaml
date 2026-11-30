@@ -70,3 +70,7 @@
 # Secret keys (stored in this file but prefer env vars to avoid git exposure):
 # - linear.api_key  → use LINEAR_API_KEY env var instead
 # - github.token    → use GITHUB_TOKEN env var instead
+
+# Port of the shared beads server on erebor. Here, not in metadata.json,
+# where bd 1.3 deprecates dolt_server_port and warns on every call.
+dolt.port: 3306
