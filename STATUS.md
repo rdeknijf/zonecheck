@@ -1,6 +1,6 @@
 # STATUS
 
-Attention: focus
+Attention: parked
 
 ## Goal
 
